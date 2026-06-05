@@ -1,0 +1,15 @@
+# 原始图片
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# 压缩输出
+compressed/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.trae/
